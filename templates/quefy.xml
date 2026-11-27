@@ -13,7 +13,6 @@
   <TemplateURL>https://raw.githubusercontent.com/Snoozyman/unraid-templates/main/templates/quefy.xml</TemplateURL>
   <Category>MediaApp:Music</Category>
   <ExtraSearchTerms>youtube spotify soundcloud music streaming</ExtraSearchTerms>
-  <Requires>yt-dlp installed on host or use external proxy</Requires>
   <License>MIT</License>
   <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/quefy" Mode="rw" Description="Persistent data directory for cookies and config." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/quefy</Config>
   <Config Name="WebUI Port" Target="3000" Default="3000" Mode="tcp" Description="Host port for the web interface." Type="Port" Display="always" Required="true" Mask="false">3000</Config>
