@@ -10,4 +10,4 @@ Community Applications template repository maintained by [Snoozyman](https://git
 
 ## Submission
 
-Submit new apps or updates via PR. Templates are auto-scanned by Community Applications every 2 hours.
+Submit new apps or updates via PR. Once this repository is accepted into Community Applications, its templates are re-scanned automatically about every 2 hours.
