@@ -2,7 +2,7 @@
   <Profile>
     Docker templates for Unraid Community Applications. Currently maintaining tools for self-hosted media, streaming, and utilities.
   </Profile>
-  <Icon>https://raw.githubusercontent.com/Snoozyman/unraid-templates/main/icon.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/Snoozyman/unraid-templates/main/icon.png</Icon>
   <WebPage>https://github.com/Snoozyman/unraid-templates</WebPage>
   <Forum>https://github.com/Snoozyman/unraid-templates/issues</Forum>
   <DonateLink>https://github.com/sponsors/Snoozyman</DonateLink>
