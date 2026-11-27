@@ -6,7 +6,7 @@
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
   <Icon>https://raw.githubusercontent.com/Snoozyman/unraid-templates/main/icon.svg</Icon>
-  <WebUI>http://[IP]:[PORT:80]</WebUI>
+  <WebUI>http://[IP]:[PORT:3000]</WebUI>
   <Overview>Multi-user YouTube, Spotify, and SoundCloud audio streaming rooms. Host creates a room, share the code — joiners queue songs, host's device plays the audio.</Overview>
   <Support>https://github.com/Snoozyman/quefy/issues</Support>
   <Project>https://github.com/Snoozyman/quefy</Project>
@@ -16,7 +16,7 @@
   <Requires>yt-dlp installed on host or use external proxy</Requires>
   <License>MIT</License>
   <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/quefy" Mode="rw" Description="Persistent data directory for cookies and config." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/quefy</Config>
-  <Config Name="PORT" Target="PORT" Default="80" Description="HTTP port for the web interface." Type="Variable" Display="always" Required="true" Mask="false">80</Config>
+  <Config Name="WebUI Port" Target="3000" Default="3000" Mode="tcp" Description="Host port for the web interface." Type="Port" Display="always" Required="true" Mask="false">3000</Config>
   <Config Name="YT_DLP_COOKIES" Target="YT_DLP_COOKIES" Default="/data/cookies.txt" Description="Path to Netscape-format cookies file for yt-dlp." Type="Variable" Display="always" Required="true" Mask="false">/data/cookies.txt</Config>
   <Config Name="SPOTIFY_CLIENT_ID" Target="SPOTIFY_CLIENT_ID" Default="" Description="Spotify App Client ID (optional, for Spotify support)." Type="Variable" Display="always" Required="false" Mask="false"/>
   <Config Name="SPOTIFY_CLIENT_SECRET" Target="SPOTIFY_CLIENT_SECRET" Default="" Description="Spotify App Client Secret (optional, for Spotify support)." Type="Variable" Display="always" Required="false" Mask="true"/>
